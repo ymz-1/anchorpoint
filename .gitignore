@@ -1,0 +1,23 @@
+build/
+.vscode/
+
+# SDK runtime work directories
+buried/
+anchor/
+
+# Generated config
+src/anchor_config.h
+
+# Local database and logs
+*.db
+*.log
+
+# Prebuilt binaries (rebuild with scripts/build.py)
+bin/*.exe
+
+# Test screenshots with machine-specific data
+docs/anchorpoint_test_run.png
+
+# Large optional marketing assets
+docs/anchorpoint_cover.png
+docs/anchorpoint_logo.png
